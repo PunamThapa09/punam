@@ -4,7 +4,7 @@ using System.Linq;
 using System.Web;
 using System.Web.Mvc;
 
-namespace tutorial6._1.Controllers
+namespace mytutorial6._1.Controllers
 {
     public class MyIDController : Controller
     {
@@ -14,4 +14,5 @@ namespace tutorial6._1.Controllers
             return View();
         }
     }
+
 }
